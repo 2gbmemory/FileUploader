@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>File Uploader</title>
+</head>
+<body>
+  <h1>File Uploader</h1>
+  <input type="file" id="fileInput">
+  <button onclick="preview()">選択</button>
+
+  <p id="info"></p>
+
+  <script>
+    function preview() {
+      const file = document.getElementById("fileInput").files[0];
+      if (!file) return;
+      document.getElementById("info").textContent =
+        `ファイル名: ${file.name}, サイズ: ${file.size} bytes`;
+    }
+  </script>
+</body>
+</html>
